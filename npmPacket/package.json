@@ -1,0 +1,11 @@
+{
+  "name": "doxytest",
+  "version": "1.0.0",
+  "description": "Just test artifact",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Doxy",
+  "license": "ISC"
+}
